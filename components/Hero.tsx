@@ -144,7 +144,7 @@ export default function Hero() {
         }}
       >
         I build scalable web applications with React, NextJS, Angular, NestJS, Express,
-        Fastify, FastAPI, Django, TypeScript, MongoDB, PostgreSQL, and Azure.
+        Fastify, FastAPI, Django, TypeScript, MongoDB, PostgreSQL, and AWS.
       </motion.p>
 
       <motion.p
