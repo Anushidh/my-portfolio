@@ -35,7 +35,7 @@ function LinkedinIcon({ size = 16 }: { size?: number }) {
 
 const socialLinks = [
   {
-    href: "/Anush_resume.pdf",
+    href: "/Anushidh_Fullstack.pdf",
     label: "Resume",
     icon: FileText,
     external: true,
